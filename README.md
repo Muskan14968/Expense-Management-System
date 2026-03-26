@@ -132,7 +132,7 @@ The Expense Management System is a comprehensive full-stack application designed
   ```
 
 ## Usage
-- Register as a new user.
+- Register as a new user
 - Log in to access your dashboard.
 - Add, edit, or delete transactions.
 - Set budgets and financial goals.
